@@ -1,0 +1,202 @@
+# =============================================================
+# Library Management System — Git Ignore
+# Django / Python backend + React / Vite frontend
+# =============================================================
+
+# -------------------------------------------------------------
+# Environment variables and local secrets
+# -------------------------------------------------------------
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Local configuration / credentials
+local_settings.py
+secrets/
+credentials/
+service-account*.json
+firebase-adminsdk*.json
+
+# -------------------------------------------------------------
+# Python virtual environments (root or any nested directory)
+# -------------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+venv.bak/
+env.bak/
+__pypackages__/
+
+# -------------------------------------------------------------
+# Python cache and compiled files
+# -------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.so
+.Python
+
+# -------------------------------------------------------------
+# Python packaging / build output
+# -------------------------------------------------------------
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# -------------------------------------------------------------
+# Django
+# -------------------------------------------------------------
+*.sqlite3
+*.sqlite3-journal
+media/
+staticfiles/
+instance/
+celerybeat-schedule
+celerybeat.pid
+dump.rdb
+
+# Keep application source static files and migrations in Git.
+# Only generated collectstatic output (staticfiles/) is ignored.
+**/migrations/__pycache__/
+
+# -------------------------------------------------------------
+# Tests, coverage, linting and type-checking
+# -------------------------------------------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+*.cover
+*.py,cover
+
+# -------------------------------------------------------------
+# Jupyter / IPython
+# -------------------------------------------------------------
+.ipynb_checkpoints/
+.ipython/
+
+# -------------------------------------------------------------
+# Node.js / React / Vite
+# -------------------------------------------------------------
+node_modules/
+dist/
+build/
+.vite/
+.cache/
+.parcel-cache/
+.turbo/
+.next/
+out/
+.nuxt/
+.svelte-kit/
+.vercel/
+.netlify/
+
+# Package-manager caches and logs
+.npm/
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Frontend tooling / tests
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+coverage/
+playwright-report/
+test-results/
+cypress/videos/
+cypress/screenshots/
+
+# -------------------------------------------------------------
+# Runtime logs and process files
+# -------------------------------------------------------------
+*.log
+logs/
+*.pid
+*.pid.lock
+*.seed
+
+# -------------------------------------------------------------
+# Temporary and backup files
+# -------------------------------------------------------------
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.swo
+*.orig
+*~
+.cache/
+tmp/
+temp/
+
+# -------------------------------------------------------------
+# IDEs and editors
+# -------------------------------------------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+# -------------------------------------------------------------
+# Operating-system files
+# -------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# -------------------------------------------------------------
+# Archives generated locally
+# -------------------------------------------------------------
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z

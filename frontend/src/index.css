@@ -1,0 +1,10 @@
+/* index.css */
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  background: #fff; /* or your app background */
+}
